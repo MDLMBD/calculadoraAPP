@@ -1,3 +1,7 @@
 // Versión Base de la Calculadora
 
+
 [Operación] Función Suma Implementada.
+
+[Operación] Función Resta Implementada.
+
